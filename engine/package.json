@@ -1,0 +1,19 @@
+{
+  "name": "engine",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@types/express": "^5.0.6",
+    "@types/redis": "^4.0.11",
+    "express": "^5.2.1",
+    "redis": "^6.1.0",
+    "vitest": "^4.1.9"
+  }
+}
